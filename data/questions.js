@@ -108,11 +108,11 @@ export const questions = [
     answer: "1"
   },
                                   {
-    question: "我們美國有經過奧勒岡州嗎？",
+    question: "我們去美國玩有經過奧勒岡州嗎？",
     answer: "沒有"
   },
                                    {
-    question: "我們美國蠻常逛的一家巨大超市叫什麼名字？(注意大小寫)",
+    question: "我們美國蠻常逛的一家巨大超市叫什麼名字？(注意英文大小寫)",
     answer: "Walmart"
   },
                                    {
@@ -166,7 +166,16 @@ export const questions = [
                                    {
     question: "本來要去聖地牙哥看什麼動物？",
     answer: "海豹"
+  },
+                                     {
+    question: "我曾經依照拼谷照鏡子的經驗說她是什麼人格？",
+    answer: "自戀型"
+  },
+                                       {
+    question: "我們曾經一起看過哪部美國的電影，其中他的主角個性很像我？",
+    answer: "大法官"
   }
+  
 ];
 
 // ➕ Add more question/answer pairs here
